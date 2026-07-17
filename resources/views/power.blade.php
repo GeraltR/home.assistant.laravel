@@ -86,7 +86,7 @@ svg{width:100%;height:100vh}
 
 <script>
 function loadAll() {
-  fetch('/api/power')
+  fetch('api/power')
     .then(function(r){ return r.json(); })
     .then(render)
     .catch(function(){});
