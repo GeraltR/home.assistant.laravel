@@ -35,4 +35,17 @@ return [
         ],
     ],
 
+    'home_assistant' => [
+        'url' => env('HA_URL'),
+        'token' => env('HA_TOKEN'),
+        'entities' => [
+            'pv' => env('HA_ENTITY_PV'),
+            'bat' => env('HA_ENTITY_BAT'),
+            'dom' => env('HA_ENTITY_DOM'),
+            'ev' => env('HA_ENTITY_EV'),
+            'siec' => env('HA_ENTITY_SIEC'),
+            'soc' => env('HA_ENTITY_SOC'),
+        ],
+    ],
+
 ];
