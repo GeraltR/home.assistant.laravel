@@ -35,6 +35,11 @@ return [
         ],
     ],
 
+    'dashboard' => [
+        'user' => env('DASHBOARD_USER'),
+        'password_hash' => env('DASHBOARD_PASSWORD_HASH'),
+    ],
+
     'home_assistant' => [
         'url' => env('HA_URL'),
         'token' => env('HA_TOKEN'),
